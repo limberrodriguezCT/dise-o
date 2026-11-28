@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('email')->unique();
-            $table->string('identification_number',20)->unique();
+            $table->string('identification_number',20);
             $table->string('gender',50);
          $table->date('birthday');
             $table->timestamps();
